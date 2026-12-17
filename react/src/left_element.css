@@ -1,0 +1,10 @@
+.leftElement_Wrap{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.leftElement_text1{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}

@@ -1,0 +1,62 @@
+.imgs_pack_1{
+    display: flex;
+    flex-direction: row;
+    align-items: flex-end;
+    gap: 25px;
+    z-index: 100;
+}
+
+.thewrapp{
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    gap:45px;
+    justify-content: center;
+    z-index: 100;
+}
+
+.h11{
+    font-size: 73px;
+    font-weight: light;
+    color: lightgray;
+    margin-bottom: -70px;
+    margin-left: -30px;
+    margin-top: 20px;
+}
+
+
+.h22{
+    font-size: 45px;
+    font-weight: light;
+}
+
+p{
+    width: 500px;
+    font-size: 20px;
+    color: gray;
+}
+
+.goview{
+    text-decoration: underline ;
+}
+
+.bottomlines{
+    height: 140px;
+    width: 1300px;
+    display: flex;
+    justify-content: space-between;
+    margin-top: -110px;
+    z-index: 1;
+}
+
+.marginizer{
+    width:100%;
+    height: 200px;
+}
+
+#bottleview{
+    object-fit: none;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}

@@ -1,0 +1,27 @@
+.bg_image1{
+    background-image: url("//images01.nicepage.com/67/f1/67f16bbc239988e3d6511bd1920da305.jpeg");
+    width: 100%;
+    height: 700px;
+    object-fit: none;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.inner2{
+    width: 1100px;
+    display: flex;
+    align-items: end;
+    flex-direction: column;
+}
+
+.other_style{
+    font-weight: 400;
+    font-size: 2.25rem;
+    line-height: 1.1;
+    text-align: end;
+    width:300px
+}
